@@ -1,0 +1,14 @@
+{
+  "name": "AirPulse Dark",
+  "dataColors": ["#22C3E6", "#F5D76E", "#5B8DEF", "#3DD68C"],
+  "background": "#111C44",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#22C3E6",
+  "visualStyles": {
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#0A1030"}}, "transparency": 0}]}},
+    "*": {"*": {
+      "background": [{"show": true, "color": {"solid": {"color": "#111C44"}}, "transparency": 0}],
+      "border": [{"show": true, "color": {"solid": {"color": "#2A3A75"}}, "radius": 10}]
+    }}
+  }
+}
