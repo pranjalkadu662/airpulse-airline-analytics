@@ -56,5 +56,3 @@ January 2025 US airline on-time performance data (about 540K flights). The raw f
 *Pranjal Kadu* | Aspiring Data Analyst
 
 LinkedIn: [Pranjal Kadu](https://www.linkedin.com/in/pranjal-kadu-5332123b8)
-
-LinkedIn: [Pranjal Kadu](https://www.linkedin.com/in/pranjal-kadu-5332123b8)
